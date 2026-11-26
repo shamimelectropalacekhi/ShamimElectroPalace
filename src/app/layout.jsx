@@ -19,6 +19,7 @@ export async function generateMetadata() {
     title: { default: `${store.name} | Home Appliances in ${store.city}`, template: `%s | ${store.name}` },
     description: store.description,
     alternates: { canonical: './' }, // each page's own address, without ?filters
+    verification: { google: process.env.GOOGLE_SITE_VERIFICATION }, // only needed for a URL-prefix Search Console property
   }
 }
 

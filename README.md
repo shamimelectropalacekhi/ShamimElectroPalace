@@ -30,7 +30,8 @@ Checks: `npm run lint`, then `node src/lib/search.check.mjs`, `node src/lib/filt
 and `node src/lib/parseDetails.check.mjs`.
 
 Optional settings (Netlify environment variables):
-- `SITE_URL` - the site's own address once it has a domain (used for the sitemap, canonical links and the link in WhatsApp messages). Without it Netlify's address is used.
+- `SITE_URL` - overrides the site's address (default `https://shamimelectropalace.com`; used for the sitemap, canonical links and the link in WhatsApp messages).
+- `GOOGLE_SITE_VERIFICATION` - the code from Search Console's "HTML tag" method. Not needed if the domain was verified by DNS.
 - `NEXT_PUBLIC_GA_ID` - a Google Analytics ID (G-...). Turns on visitor statistics and counts WhatsApp and call taps.
 
 Brand colours live at the top of `src/app/globals.css`.

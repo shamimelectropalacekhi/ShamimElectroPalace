@@ -25,8 +25,8 @@ const QUERY = `{
   }
 }`
 
-// Where the site lives. Netlify sets URL; set SITE_URL once the shop has its own domain.
-const siteUrl = (process.env.SITE_URL || process.env.URL || 'https://shamimelectropalace.netlify.app').replace(/\/$/, '')
+// Where the site lives: used by the sitemap, canonical links and WhatsApp messages. SITE_URL overrides it.
+const siteUrl = (process.env.SITE_URL || 'https://shamimelectropalace.com').replace(/\/$/, '')
 
 // Sanity's image CDN resizes on the fly.
 const sized = (url, width) => url && `${url}?w=${width}&auto=format&fit=max`
